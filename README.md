@@ -26,7 +26,8 @@ I enjoy working across different areas of software development, from designing w
 
 - 🎓 Pursuing a Bachelor's degree in Software Engineering.
 - 👨‍💼 Co-Lead at Google Developer Groups on Campus UNITEN.
-- 🥈 2nd Place — PRO-C Prompt Quest AI Mini Hackathon.
+- 🥈 2nd Place — PRO-C Prompt Quest AI Mini Hackathon (`Thayyib`).
+- 🥈 Runner-Up — DevStart 2026 by GDGoC UNITEN (`HazeWatch`).
 - 💻 Building web applications, mobile apps, and developer tools.
 - 🐧 Exploring Linux, Docker, cloud technologies, and self-hosting.
 - 🌱 Continuously learning through projects and collaboration.
@@ -66,7 +67,7 @@ I enjoy working across different areas of software development, from designing w
 Projects that reflect my interests in software engineering, practical problem-solving, and experimentation.
 
 ### 🌫️ HazeWatch
-A haze-monitoring platform designed to make environmental information, air quality observations, and trends easier to understand.
+A Malaysia air-quality and haze-monitoring dashboard built with Next.js, MapLibre, and Supabase — **Runner-Up at DevStart 2026 by GDGoC UNITEN**.
 
 **Focus:** Environmental data · Web development · Data visualization
 
@@ -121,6 +122,12 @@ An AI-assisted halal-compliance platform designed to help manufacturers and SMEs
 ## Achievements & Community
 
 <div align="center">
+
+### 🥈 DevStart 2026 (GDGoC UNITEN)
+
+**Runner-Up**
+
+Recognized for **HazeWatch**, a Malaysia air-quality and haze intelligence dashboard powered by official APIMS readings, interactive station mapping, and health guidance.
 
 ### 🥈 PRO-C Prompt Quest AI Mini Hackathon
 
