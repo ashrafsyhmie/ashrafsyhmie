@@ -8,6 +8,7 @@
 
 Building useful software through engineering, experimentation, and collaboration.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://ashrafsyhmie.my/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ashrafsyhmie)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4285F4?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashraf-syahmie-1969a8269/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ashrafsyhmie/)
@@ -69,17 +70,33 @@ A haze-monitoring platform designed to make environmental information, air quali
 
 **Focus:** Environmental data · Web development · Data visualization
 
+[Repository →](https://github.com/ashrafsyhmie/HazeWatch) · [Live Demo →](https://hazewatch-drab.vercel.app)
+
 ### 🛡️ Sentinel-U
 A campus crisis-management concept exploring emergency coordination, evacuation planning, resource monitoring, and digital-twin technologies.
 
 **Focus:** Crisis management · Software architecture · Digital twin
 
 ### 📄 PDFKit
-A developer-focused project exploring PDF functionality and document workflows.
+A browser-based online PDF tools platform built with React, Vite, and `pdf-lib` for merging, splitting, and compressing documents client-side.
 
 **Focus:** Web development · Document processing · Developer tools
 
-[Explore PDFKit →](https://github.com/ashrafsyhmie/pdfkit)
+[Repository →](https://github.com/ashrafsyhmie/PDFKit-Remastered) · [Live Demo →](https://pdf-kit-remastered.vercel.app)
+
+### 🏥 MedAssist
+A clinical appointment scheduling and Electronic Medical Records (EMR) platform built with TypeScript.
+
+**Focus:** Full-stack web · Healthcare workflows · TypeScript
+
+[Repository →](https://github.com/ashrafsyhmie/medassist)
+
+### 📱 scrcpy hub
+A zero-dependency local web dashboard for managing Android devices with `scrcpy` and OBS Studio (presets, USB → Wi-Fi switching, and live logs).
+
+**Focus:** Developer tools · Node.js · Streaming workflows
+
+[Repository →](https://github.com/ashrafsyhmie/scrpy-hub)
 
 ### 🏃 Kinetic
 A Flutter-based fitness application exploring mobile application development and activity-related functionality.
@@ -87,9 +104,11 @@ A Flutter-based fitness application exploring mobile application development and
 **Focus:** Flutter · Mobile development
 
 ### 🌱 Thayyib
-An AI-assisted halal-compliance concept designed to help manufacturers and SMEs identify potential ingredient and expiry-related issues.
+An AI-assisted halal-compliance platform designed to help manufacturers and SMEs identify potential ingredient and expiry-related issues.
 
 **Focus:** AI integration · Compliance workflows · Problem-solving
+
+[Repository →](https://github.com/ashrafsyhmie/Thayyib) · [Live Demo →](https://thayyib.vercel.app)
 
 <div align="center">
 
