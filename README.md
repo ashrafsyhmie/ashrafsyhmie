@@ -57,7 +57,7 @@ I enjoy working across different areas of software development, from designing w
 ### Tools, Databases & Infrastructure
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,mysql,firebase,nginx,git,github,figma,arduino,godot,selenium,npm,notion,canva" alt="Tools, databases and infrastructure technologies" />
+  <img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,vercel,cloudflare,mysql,firebase,nginx,git,github,figma,arduino,godot,selenium,npm,notion,canva" alt="Tools, databases and infrastructure technologies" />
 </div>
 
 ---
